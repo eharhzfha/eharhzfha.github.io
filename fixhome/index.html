@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FixHome — anteprima e questionario di usabilità</title>
+    <meta
+      name="description"
+      content="Anteprima delle funzionalità di FixHome, la web app per prenotare interventi tecnici domestici con preventivo immediato e stato tracciato. In fondo alla pagina il questionario di usabilità."
+    />
+    <meta name="theme-color" content="#070c10" />
+    <meta property="og:type" content="website" />
+    <!-- Percorsi relativi: la pagina funziona anche dentro una sottocartella,
+         es. https://<account>.github.io/<repo-pages>/fixhome/.
+         Dopo la pubblicazione si può sostituire og:url/og:image con l'URL
+         assoluto definitivo per un'anteprima social ottimale. -->
+    <meta property="og:url" content="./" />
+    <meta property="og:title" content="FixHome — anteprima e questionario" />
+    <meta
+      property="og:description"
+      content="Screenshot reali, flussi principali e questionario per valutare funzionalità e usabilità della preview."
+    />
+    <meta property="og:image" content="assets/01-home.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070c10'/%3E%3Cpath d='M8 17.5 16 10l8 7.5' stroke='%2334d399' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 17v6h10v-6' stroke='%2334d399' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Vai al contenuto</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="FixHome, torna all'inizio">
+          <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M5 17.5 16 8l11 9.5" />
+            <path d="M9 17v8h14v-8" />
+          </svg>
+          <span>FixHome</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Sezioni della pagina">
+          <a href="#funzionalita">Funzionalità</a>
+          <a href="#preview">Preview</a>
+          <a href="#tecnica">Tecnica</a>
+          <a class="nav-cta" href="#questionario">Questionario</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            Anteprima pubblica · v0.1.0
+          </p>
+
+          <h1>
+            Il tecnico giusto,
+            <span class="text-gradient">preventivo chiaro</span>,
+            appuntamento tracciato.
+          </h1>
+
+          <p class="lede">
+            FixHome è la web app per prenotare interventi tecnici domestici:
+            idraulica, elettricità, climatizzazione, fabbro, ristrutturazioni ed
+            elettrodomestici. Descrivi il problema, ricevi subito il prezzo e
+            scegli la fascia oraria. Lo stato della richiesta resta visibile
+            fino alla recensione finale.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#questionario">
+              Compila il questionario
+            </a>
+            <a
+              class="button button-ghost"
+              href="https://github.com/eharhzfha/FixHome"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Repository su GitHub
+            </a>
+          </div>
+
+          <ul class="hero-facts" aria-label="Numeri del progetto">
+            <li><strong>16</strong> servizi in 6 categorie</li>
+            <li><strong>4</strong> stati tracciati del lavoro</li>
+            <li><strong>1</strong> codice prenotazione <code>FX-XXXXXX</code></li>
+            <li><strong>124</strong> test automatici</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="come-funziona" aria-labelledby="come-title">
+        <div class="wrap">
+          <p class="section-kicker">Il flusso</p>
+          <h2 id="come-title">Come funziona</h2>
+
+          <ol class="steps">
+            <li class="glass">
+              <span class="step-number" aria-hidden="true">1</span>
+              <h3>Descrivi il problema</h3>
+              <p>
+                Scegli la categoria, il servizio e il livello di complessità.
+                Indica l'urgenza e la città dell'intervento.
+              </p>
+            </li>
+            <li class="glass">
+              <span class="step-number" aria-hidden="true">2</span>
+              <h3>Ricevi il preventivo</h3>
+              <p>
+                Il prezzo è calcolato prima della prenotazione: tariffa base,
+                maggiorazione urgenza, complessità e diritto di chiamata fisso.
+              </p>
+            </li>
+            <li class="glass">
+              <span class="step-number" aria-hidden="true">3</span>
+              <h3>Prenota la fascia oraria</h3>
+              <p>
+                Scegli uno slot libero e conferma. Ricevi un codice univoco per
+                seguire la richiesta senza creare un account.
+              </p>
+            </li>
+            <li class="glass">
+              <span class="step-number" aria-hidden="true">4</span>
+              <h3>Segui e valuta</h3>
+              <p>
+                La dashboard assegna il tecnico e avanza lo stato. A lavoro
+                concluso puoi lasciare una recensione verificata.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="funzionalita" aria-labelledby="funzionalita-title">
+        <div class="wrap">
+          <p class="section-kicker">Cosa c'è dentro</p>
+          <h2 id="funzionalita-title">Funzionalità della preview</h2>
+
+          <div class="cards">
+            <article class="card glass">
+              <h3>Catalogo di servizi</h3>
+              <p>
+                16 servizi divisi in 6 categorie, con tempo medio di risposta e
+                prezzo di partenza dichiarati in modo trasparente.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Preventivo deterministico</h3>
+              <p>
+                Lo stesso input produce sempre lo stesso prezzo. Il calcolo è
+                ripetuto lato server prima di salvare la prenotazione.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Slot e doppie prenotazioni</h3>
+              <p>
+                Le fasce orarie occupate vengono escluse; un vincolo sul
+                database impedisce due interventi sullo stesso tecnico e slot.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Stato tracciato</h3>
+              <p>
+                <code>IN_ATTESA → CONFERMATO → IN_CORSO → COMPLETATO</code>, con
+                <code>RIFIUTATO</code> e <code>CANCELLATO</code> come stati
+                terminali.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Dashboard operativa</h3>
+              <p>
+                KPI, filtri per stato, tecnico e periodo, assegnazione del
+                tecnico e avanzamento della richiesta.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Area cliente</h3>
+              <p>
+                Codice di prenotazione più cognome: il cliente annulla o
+                riprogramma finché la richiesta è aperta, senza account.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Recensioni verificate</h3>
+              <p>
+                Una sola valutazione 1–5 dopo il completamento. Le più recenti
+                compaiono in home; l'admin può nasconderle o eliminarle.
+              </p>
+            </article>
+            <article class="card glass">
+              <h3>Privacy e sicurezza</h3>
+              <p>
+                Pagina <code>/privacy</code>, cookie tecnici, sessioni firmate,
+                throttle sui tentativi di accesso e conservazione programmata.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="preview" aria-labelledby="preview-title">
+        <div class="wrap">
+          <p class="section-kicker">Screenshot reali</p>
+          <h2 id="preview-title">La preview in cinque schermate</h2>
+          <p class="section-intro">
+            Le immagini sono catturate dall'applicazione in esecuzione con i
+            dati dimostrativi, non sono mockup.
+          </p>
+
+          <div class="shots">
+            <figure class="shot glass shot-wide">
+              <img
+                src="assets/01-home.jpg"
+                alt="Home di FixHome con categorie di servizi, preventivo istantaneo e recensioni verificate"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>Home</strong> — categorie, preventivo istantaneo,
+                come funziona e recensioni verificate.
+              </figcaption>
+            </figure>
+
+            <figure class="shot glass">
+              <img
+                src="assets/02-servizi.jpg"
+                alt="Pagina servizi con ricerca, filtro per categoria e schede dei 16 servizi"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>/servizi</strong> — ricerca, filtro per categoria e
+                tempi di risposta.
+              </figcaption>
+            </figure>
+
+            <figure class="shot glass">
+              <img
+                src="assets/03-prenota.jpg"
+                alt="Form di prenotazione con scelta del servizio, urgenza, complessità e riepilogo del prezzo"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>/prenota</strong> — form completo e riepilogo del prezzo
+                aggiornato in tempo reale.
+              </figcaption>
+            </figure>
+
+            <figure class="shot glass">
+              <img
+                src="assets/04-accedi.jpg"
+                alt="Pagina di accesso per staff e area cliente con codice prenotazione"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>/accedi</strong> — login staff e accesso del cliente con
+                codice e cognome.
+              </figcaption>
+            </figure>
+
+            <figure class="shot glass shot-wide">
+              <img
+                src="assets/05-dashboard.jpg"
+                alt="Dashboard operativa con indicatori, elenco prenotazioni, assegnazione tecnico e cambio di stato"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>/dashboard</strong> — KPI, filtri, assegnazione del
+                tecnico e avanzamento degli stati.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tecnica" aria-labelledby="tecnica-title">
+        <div class="wrap">
+          <p class="section-kicker">Sotto il cofano</p>
+          <h2 id="tecnica-title">Stack e qualità</h2>
+
+          <div class="tech-grid">
+            <div class="glass tech-panel">
+              <h3>Stack tecnico</h3>
+              <dl class="spec">
+                <div><dt>Framework</dt><dd>Next.js 16.4 (App Router, Server Actions)</dd></div>
+                <div><dt>UI</dt><dd>React 19, Tailwind CSS 4, lucide-react</dd></div>
+                <div><dt>Linguaggio</dt><dd>TypeScript 5</dd></div>
+                <div><dt>Dati</dt><dd>Prisma 7 + SQLite (<code>better-sqlite3</code>)</dd></div>
+                <div><dt>Test</dt><dd>Node test runner + Playwright</dd></div>
+                <div><dt>Runtime</dt><dd>Node.js 22+</dd></div>
+              </dl>
+            </div>
+
+            <div class="glass tech-panel">
+              <h3>Qualità e produzione</h3>
+              <ul class="checklist">
+                <li>124 test automatici su prezzi, slot, token e stato</li>
+                <li>Suite end-to-end sul ciclo completo di prenotazione</li>
+                <li>CI su ogni push: test, E2E, lint e build</li>
+                <li>Backup SQLite verificato e rotazione con <code>--keep</code></li>
+                <li>Smoke check post-deploy con <code>npm run smoke:prod</code></li>
+                <li>Header di sicurezza e cookie <code>Secure</code> in produzione</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section questionnaire-section" id="questionario" aria-labelledby="questionario-title">
+        <div class="wrap narrow">
+          <p class="section-kicker">La tua opinione conta</p>
+          <h2 id="questionario-title">Questionario di funzionalità e usabilità</h2>
+          <p class="section-intro">
+            Cinque minuti per valutare la preview. Le risposte vengono
+            raccolte come issue GitHub: nessun server, nessun tracciamento e
+            nessun dato personale obbligatorio.
+          </p>
+
+          <form id="questionario-form" class="glass form" novalidate>
+            <fieldset class="field-group">
+              <legend>1. Chi sta compilando</legend>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="nome">Nome (facoltativo)</label>
+                  <input
+                    id="nome"
+                    name="nome"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Nome e cognome o nickname"
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="ruolo">Ruolo</label>
+                  <select id="ruolo" name="ruolo" required>
+                    <option value="">Seleziona…</option>
+                    <option>Studente</option>
+                    <option>Docente</option>
+                    <option>Membro del gruppo</option>
+                    <option>Utente esterno</option>
+                    <option>Preferisco non dirlo</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend>2. Valutazione della preview</legend>
+              <p class="hint">1 = insufficiente, 5 = ottimo.</p>
+
+              <div class="rating" data-rating="funzionalita">
+                <span class="rating-label" id="label-funzionalita">
+                  Funzionalità offerte
+                </span>
+                <div class="rating-scale" role="radiogroup" aria-labelledby="label-funzionalita">
+                  <label><input type="radio" name="funzionalita" value="1" required /><span>1</span></label>
+                  <label><input type="radio" name="funzionalita" value="2" /><span>2</span></label>
+                  <label><input type="radio" name="funzionalita" value="3" /><span>3</span></label>
+                  <label><input type="radio" name="funzionalita" value="4" /><span>4</span></label>
+                  <label><input type="radio" name="funzionalita" value="5" /><span>5</span></label>
+                </div>
+              </div>
+
+              <div class="rating" data-rating="chiarezza">
+                <span class="rating-label" id="label-chiarezza">
+                  Chiarezza di informazioni e prezzi
+                </span>
+                <div class="rating-scale" role="radiogroup" aria-labelledby="label-chiarezza">
+                  <label><input type="radio" name="chiarezza" value="1" required /><span>1</span></label>
+                  <label><input type="radio" name="chiarezza" value="2" /><span>2</span></label>
+                  <label><input type="radio" name="chiarezza" value="3" /><span>3</span></label>
+                  <label><input type="radio" name="chiarezza" value="4" /><span>4</span></label>
+                  <label><input type="radio" name="chiarezza" value="5" /><span>5</span></label>
+                </div>
+              </div>
+
+              <div class="rating" data-rating="usabilita">
+                <span class="rating-label" id="label-usabilita">
+                  Usabilità dei flussi (prenotazione, area cliente, dashboard)
+                </span>
+                <div class="rating-scale" role="radiogroup" aria-labelledby="label-usabilita">
+                  <label><input type="radio" name="usabilita" value="1" required /><span>1</span></label>
+                  <label><input type="radio" name="usabilita" value="2" /><span>2</span></label>
+                  <label><input type="radio" name="usabilita" value="3" /><span>3</span></label>
+                  <label><input type="radio" name="usabilita" value="4" /><span>4</span></label>
+                  <label><input type="radio" name="usabilita" value="5" /><span>5</span></label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="flusso">Flusso che hai trovato più utile</label>
+                <select id="flusso" name="flusso">
+                  <option value="">Non indicato</option>
+                  <option>Home e preventivo istantaneo</option>
+                  <option>Catalogo /servizi</option>
+                  <option>Prenotazione /prenota</option>
+                  <option>Area cliente</option>
+                  <option>Dashboard operativa</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend>3. Feedback aperto</legend>
+
+              <div class="field">
+                <label for="migliorie">Cosa miglioreresti?</label>
+                <textarea
+                  id="migliorie"
+                  name="migliorie"
+                  rows="4"
+                  maxlength="1500"
+                  placeholder="Un attrito, una funzione poco chiara, un passaggio da semplificare…"
+                ></textarea>
+              </div>
+
+              <div class="field">
+                <label for="suggerimenti">Suggerimenti e funzionalità mancanti</label>
+                <textarea
+                  id="suggerimenti"
+                  name="suggerimenti"
+                  rows="4"
+                  maxlength="1500"
+                  placeholder="Cosa ti aspetteresti di trovare e non c'è?"
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <div class="form-consent">
+              <label class="checkbox">
+                <input id="consenso" name="consenso" type="checkbox" required />
+                <span>
+                  Acconsento a pubblicare queste risposte come issue pubblica
+                  nel repository FixHome. Il nome è facoltativo.
+                </span>
+              </label>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">
+                Invia su GitHub
+              </button>
+              <button class="button button-ghost" type="button" id="copy-answer">
+                Copia il testo
+              </button>
+            </div>
+
+            <p class="form-note">
+              “Invia su GitHub” apre la pagina di creazione issue con le
+              risposte già compilate: serve un account GitHub e un ultimo clic
+              su <em>Submit new issue</em>. “Copia il testo” produce lo stesso
+              riepilogo in Markdown, da incollare dove preferisci.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>
+          <strong>FixHome</strong> — progetto didattico GPOI 2026/2027, gruppo
+          Golf (Damine, Zambaiti).
+        </p>
+        <p class="footer-links">
+          <a href="https://github.com/eharhzfha/FixHome" target="_blank" rel="noreferrer noopener">Repository</a>
+          <a href="https://github.com/eharhzfha/FixHome/issues" target="_blank" rel="noreferrer noopener">Issue</a>
+          <a href="#questionario">Questionario</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/questionario.js" defer></script>
+  </body>
+</html>
