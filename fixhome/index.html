@@ -10,18 +10,26 @@
     />
     <meta name="theme-color" content="#070c10" />
     <meta property="og:type" content="website" />
-    <!-- Percorsi relativi: la pagina funziona anche dentro una sottocartella,
-         es. https://<account>.github.io/<repo-pages>/fixhome/.
-         Dopo la pubblicazione si può sostituire og:url/og:image con l'URL
-         assoluto definitivo per un'anteprima social ottimale. -->
-    <meta property="og:url" content="./" />
+    <!-- URL assoluti: i crawler social non risolvono i percorsi relativi.
+         La preview è pubblicata su GitHub Pages nella sottocartella fixhome/;
+         se l'URL cambia, aggiornare qui e ricopiare la pagina. -->
+    <meta property="og:url" content="https://eharhzfha.github.io/fixhome/" />
     <meta property="og:title" content="FixHome — anteprima e questionario" />
     <meta
       property="og:description"
       content="Screenshot reali, flussi principali e questionario per valutare funzionalità e usabilità della preview."
     />
-    <meta property="og:image" content="assets/01-home.jpg" />
+    <meta
+      property="og:image"
+      content="https://eharhzfha.github.io/fixhome/assets/01-home.jpg"
+    />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="900" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://eharhzfha.github.io/fixhome/assets/01-home.jpg"
+    />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070c10'/%3E%3Cpath d='M8 17.5 16 10l8 7.5' stroke='%2334d399' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 17v6h10v-6' stroke='%2334d399' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="assets/styles.css" />
   </head>
